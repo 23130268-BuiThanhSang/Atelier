@@ -359,13 +359,13 @@ export default function ProductDetail() {
                 </Button>
               </div>
 
-              <div className="mt-6 rounded-2xl border border-[#e6d68e] bg-[#fefccf] p-5">
-                <p className="text-sm font-bold text-zinc-950">Dữ liệu sản phẩm đã sẵn sàng cho các bước sau</p>
-                <p className="mt-2 text-sm leading-6 text-zinc-600">
-                  Sản phẩm này có cấu trúc variant, hình ảnh, tồn kho và thông tin cơ bản để sau này nối với
-                  cart, order và Design Studio.
-                </p>
-              </div>
+              {/*<div className="mt-6 rounded-2xl border border-[#e6d68e] bg-[#fefccf] p-5">*/}
+              {/*  <p className="text-sm font-bold text-zinc-950">Dữ liệu sản phẩm đã sẵn sàng cho các bước sau</p>*/}
+              {/*  <p className="mt-2 text-sm leading-6 text-zinc-600">*/}
+              {/*    Sản phẩm này có cấu trúc variant, hình ảnh, tồn kho và thông tin cơ bản để sau này nối với*/}
+              {/*    cart, order và Design Studio.*/}
+              {/*  </p>*/}
+              {/*</div>*/}
             </section>
           </div>
 
